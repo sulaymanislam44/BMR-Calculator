@@ -1,0 +1,6 @@
+# সব সার্চ ইঞ্জিনকে অনুমতি দেওয়া হলো
+User-agent: *
+Allow: /
+
+# yourdomain.com বদলে আপনার আসল ডোমেইন দিন
+Sitemap: https://yourdomain.com/sitemap.xml
